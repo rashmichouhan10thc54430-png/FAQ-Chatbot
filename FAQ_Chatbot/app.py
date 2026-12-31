@@ -60,7 +60,7 @@ faq_vectors = vectorizer.fit_transform(
     [preprocess_text(q) for q in faq_questions]
 )
 
-def chatbot_response(user_question):
+def chatbot_response(user_question, history=None):
     cleaned_question = preprocess_text(user_question)
 
     if not cleaned_question:
